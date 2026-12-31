@@ -1,7 +1,8 @@
 # AD-Twitcher - status and handover
 
-Version 1.0.10. Source audited in full again on 26 October 2026, and 1.0.10
-ships the fixes from that pass; the previous full audit was 1.0.7 on
+Source version 1.0.10, not released on GitHub yet (latest there: 1.0.9). I went
+through the full source again on 26 October 2026 (my own review, not an outside
+audit), and 1.0.10 contains the fixes from that pass; the previous full review was 1.0.7 on
 17 August 2026. Per-version changes are in `docs/release-notes-X.Y.Z.md`
 (1.0.8, 1.0.9, 1.0.10). Releasing, including the required `production`
 approval, is described in `docs/RELEASING.md`.
